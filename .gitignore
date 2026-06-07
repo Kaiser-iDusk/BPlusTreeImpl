@@ -1,0 +1,28 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.o
+*.obj
+
+# Static and Dynamic libraries
+*.so
+*.so.*
+*.a
+*.lib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Custom compiled binaries (like the 'prog' binary)
+prog
+
+# Core dumps
+core
+core.*
